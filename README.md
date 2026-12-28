@@ -6,6 +6,12 @@
 
 の付属データです。
 
+## 本(電子版)はBoothで買えます
+
+装置の設計・材料・作り方・失敗したことまでをまとめた本の電子版(PDF)は、Boothで販売しています。
+
+https://ryusuiuzumaki.booth.pm/items/9547974
+
 ## 内容
 
 ### Arduino/reynolds_flow/
